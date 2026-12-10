@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>指尖的圣诞 · 粒子互动相册</title>
+    <link rel="icon" href="data:," />
+    <!-- The tree can start rendering while optional camera libraries load. -->
+    <script async src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script>
+      // Ensure Camera is available globally
+      window.addEventListener('load', () => {
+        if (typeof Camera === 'undefined' && typeof window.Camera === 'undefined') {
+          console.warn('MediaPipe Camera not found in expected location');
+        }
+      });
+    </script>
+    <style>
+      body { margin: 0; overflow: hidden; background-color: #050505; }
+    </style>
+  <script type="module" crossorigin src="./assets/app-BZAS7dW1.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/sceneMotion-OmikFz4b.js">
+  <link rel="stylesheet" crossorigin href="./assets/app-DVhZzwB8.css">
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
