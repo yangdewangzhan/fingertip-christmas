@@ -5,23 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>指尖的圣诞 · 粒子互动相册</title>
     <link rel="icon" href="data:," />
-    <!-- The tree can start rendering while optional camera libraries load. -->
-    <script async src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <!-- MediaPipe Hands provides landmark tracking. Camera access uses getUserMedia directly. -->
     <script async src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
-    <script>
-      // Ensure Camera is available globally
-      window.addEventListener('load', () => {
-        if (typeof Camera === 'undefined' && typeof window.Camera === 'undefined') {
-          console.warn('MediaPipe Camera not found in expected location');
-        }
-      });
-    </script>
     <style>
       body { margin: 0; overflow: hidden; background-color: #050505; }
     </style>
-  <script type="module" crossorigin src="./assets/app-BZAS7dW1.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/sceneMotion-OmikFz4b.js">
-  <link rel="stylesheet" crossorigin href="./assets/app-DVhZzwB8.css">
+  <script type="module" crossorigin src="/gesture-christmas-tree-2/assets/app-CVqeBgaf.js"></script>
+  <link rel="modulepreload" crossorigin href="/gesture-christmas-tree-2/assets/sceneMotion-DBlmB_Xk.js">
+  <link rel="stylesheet" crossorigin href="/gesture-christmas-tree-2/assets/app-B_2BF84D.css">
 </head>
   <body>
     <div id="root"></div>
